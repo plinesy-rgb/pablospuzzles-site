@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pablo's Puzzles | The Suspect Grid murder mystery puzzle books</title>
+<meta name="description" content="Murder mystery logic puzzles by Pablo Linez. 80 cases, every statement true. Can you find the killer? Try a free case.">
+<meta property="og:title" content="The Suspect Grid: Murder Most Foul">
+<meta property="og:description" content="80 murder mystery logic puzzles. Every statement is true. Can you find the killer?">
+<meta property="og:image" content="https://pablospuzzles.com/img/cover.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#141a36;--navy2:#1f2750;--red:#e63946;--gold:#f2c14e;--cream:#fbf6ec;--ink:#2b2d42;--teal:#2a9d8f;--muted:#6b6f80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.6 Lora,Georgia,serif}
+h1,h2,h3,.btn,.kicker,nav{font-family:Poppins,system-ui,sans-serif}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+nav img{height:52px;width:auto;border-radius:6px}
+nav .links{display:flex;gap:20px;font-weight:500;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 72px}
+.kicker{color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;margin:0 0 10px}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:0 0 18px;font-weight:800}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:20px;opacity:.9;margin:0 0 28px}
+.hero .cover{transform:rotate(2deg);box-shadow:0 24px 50px rgba(0,0,0,.5);border-radius:4px;max-width:380px;margin-left:auto}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.ghost{border:2px solid currentColor}
+section{padding:72px 0}
+section h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px;color:var(--navy)}
+.lead{font-size:20px;color:var(--muted);max-width:680px;margin:0 0 36px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.fact{background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 0 rgba(20,26,54,.08)}
+.fact b{display:block;font-family:Poppins,sans-serif;font-size:30px;color:var(--red);line-height:1.1}
+.case{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.case img{background:#fff;border-radius:12px;padding:14px;box-shadow:0 10px 30px rgba(20,26,54,.12)}
+.rules{background:#fff;border-radius:14px;padding:24px 26px}
+.rules h3{margin:0 0 10px;color:var(--teal);font-size:18px}
+.rules ol{margin:0 0 20px;padding-left:22px}
+details{background:var(--navy);color:#fff;border-radius:12px;padding:16px 20px;margin-top:16px}
+summary{cursor:pointer;font-family:Poppins,sans-serif;font-weight:700}
+details p{margin:12px 0 0}
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}
+.dark .lead{color:#c9cde0}
+.video{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.video video{border-radius:16px;max-height:640px;margin:0 auto;background:#000}
+.solutions{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{border-radius:16px;padding:28px}
+.card.free{background:#fff}
+.card.full{background:var(--navy2);color:#fff}
+.card h3{margin:0 0 8px;font-size:22px}
+.card p{margin:0 0 20px}
+.soon{background:#fff;border:2px dashed #cfc6b0;border-radius:16px;padding:28px;display:flex;gap:24px;align-items:center}
+.soon b{font-family:Poppins,sans-serif;color:var(--red)}
+footer{background:var(--navy);color:#c9cde0;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+@media (max-width:820px){
+  nav .links{display:none}
+  .hero,.case,.video,.solutions{grid-template-columns:1fr}
+  .hero{padding:32px 0 56px;gap:32px}
+  .hero .cover{margin:0 auto;max-width:280px}
+  .facts{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+  .soon{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#"><img src="img/logo.jpg" alt="The Suspect Grid - Puzzles by Pablo Linez"></a>
+      <div class="links"><a href="#free-case">Free case</a><a href="#trailer">Trailer</a><a href="#solutions">Video solutions</a><a href="#buy">Buy</a></div>
+    </nav>
+    <div class="hero">
+      <div>
+        <p class="kicker">The Suspect Grid: Murder Most Foul</p>
+        <h1>24 suspects. 80 bodies. <span>Murder Most Foul in Pebblecombe.</span></h1>
+        <p>80 murder mystery logic puzzles for armchair detectives. Place every suspect on the floor plan, and the killer is the one left alone with the victim. No guessing, just pure deduction.</p>
+        <div class="btns" id="buy">
+          <a class="btn red" href="https://www.amazon.co.uk/s?k=9798142262967">Buy on Amazon UK</a>
+          <a class="btn ghost" href="https://www.amazon.com/s?k=9798142262967">Amazon US</a>
+          <a class="btn gold" href="#free-case">Try a free case</a>
+        </div>
+      </div>
+      <img class="cover" src="img/cover.jpg" alt="Cover of The Suspect Grid: Murder Most Foul by Pablo Linez">
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What's inside</h2>
+    <p class="lead">A seaside village, a grand hotel, night trains and country houses. The same twenty-four suspects keep turning up wherever a body is found.</p>
+    <div class="facts">
+      <div class="fact"><b>80</b>brand-new cases</div>
+      <div class="fact"><b>5</b>difficulty levels, from Rookie to the hardest 5-star cases</div>
+      <div class="fact"><b>100%</b>solvable by logic alone, with no guessing</div>
+      <div class="fact"><b>Every</b>case has a fully worked solution at the back</div>
+    </div>
+  </div>
+</section>
+
+<section id="free-case" style="background:#fff3dc">
+  <div class="wrap">
+    <h2>Try Case 1 free: The Crab Pot</h2>
+    <p class="lead">Mr Pemberton swore his crab pots were the finest in Pebblecombe. Today the crabs are keeping very quiet, and so, for once, is Mr Pemberton.</p>
+    <div class="case">
+      <img src="img/case1-puzzle.png" alt="Case 1, The Crab Pot: a 5 by 5 floor plan with witness statements">
+      <div class="rules">
+        <h3>How to play</h3>
+        <ol>
+          <li>Each row and each column holds exactly one person.</li>
+          <li>Every witness statement is true.</li>
+          <li>The killer is the only other person in the victim's room.</li>
+        </ol>
+        <div class="btns"><a class="btn red" href="free-case-the-crab-pot.pdf" download>Download the printable case (PDF)</a></div>
+        <details>
+          <summary>Reveal the killer</summary>
+          <p>Olive Fairweather, the librarian. She was beside the chair at D2, in the same room as the body at E3. <a href="https://payhip.com/b/lOT17">Watch the full narrated solution free.</a></p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trailer" class="dark">
+  <div class="wrap video">
+    <video controls playsinline preload="metadata" poster="img/cover.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3Ly1HM4Hg2ioM0Z945mFKf747JK/8671bf1f-5b56-424e-afab-1c7d5827949f.mp4"></video>
+    <div>
+      <p class="kicker">The trailer</p>
+      <h2>Can you find the killer?</h2>
+      <p class="lead">Watch a case being cracked from first clue to "Case closed", then try one yourself.</p>
+      <a class="btn red" href="https://www.amazon.co.uk/s?k=9798142262967">Get the book</a>
+    </div>
+  </div>
+</section>
+
+<section id="solutions">
+  <div class="wrap">
+    <h2>Stuck? Watch it solved.</h2>
+    <p class="lead">Every case has a narrated video solution that walks through each deduction step by step. Solve first, then watch. No peeking at the killer!</p>
+    <div class="solutions">
+      <div class="card free">
+        <h3>Free sample</h3>
+        <p>Case 1 and Case 65 solved in full, so you can see how it works.</p>
+        <a class="btn gold" href="https://payhip.com/b/lOT17">Watch free</a>
+      </div>
+      <div class="card full">
+        <h3>All 80 video solutions</h3>
+        <p>Every case in the book, narrated and solved step by step. Download once, keep forever.</p>
+        <a class="btn red" href="https://payhip.com/b/FmyQu">Get all 80</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="soon">
+      <div><b>Coming next: The Suspect Grid 2, Let the Slay Bells Ring.</b><br>80 festive murder mysteries. Follow Pablo's Puzzles to hear when it's out.</div>
+      <div class="btns" style="flex-shrink:0">
+        <a class="btn ghost" href="https://www.facebook.com/" aria-label="Pablo's Puzzles on Facebook">Facebook</a>
+        <a class="btn ghost" href="https://www.instagram.com/" aria-label="Pablo's Puzzles on Instagram">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Pablo Linez. Pablo's Puzzles.</span>
+    <span>The Suspect Grid: Murder Most Foul. ISBN 9798142262967</span>
+  </div>
+</footer>
+
+</body>
+</html>
